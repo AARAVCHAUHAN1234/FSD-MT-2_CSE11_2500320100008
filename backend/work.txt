@@ -1,0 +1,28 @@
+room booking management
+roomNumber
+roomType
+pricePerNight
+capacity
+amenities  
+status
+createdAt
+ Post-/api/rooms
+ Get-/api/rooms
+Get-/apiooms:id
+PUT- /api/rooms:id
+delete -/api/rooms:id/
+
+customer
+customerName
+email
+address
+isProofType
+createdAt
+
+ Post-/api/bookingsn
+ Get-/api/bookings
+Get-/api/bookings:id
+PUT- /api/bookings/customers/:customerId
+delete -/api/bookings:id/caancel
+
+
